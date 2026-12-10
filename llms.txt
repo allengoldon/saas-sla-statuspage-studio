@@ -1,0 +1,17 @@
+# DevPulse SaaS SLA & Statuspage Studio
+
+> Zero-Upload SRE SLA Error-Budget Calculator (99.0%-99.999%), Incident Timeline MTTR/MTBF & Blameless Postmortem Markdown Generator, and Statuspage/Slack/PagerDuty Webhook JSON Validator. 100% browser-local execution with strict default-src 'none'; connect-src 'none' CSP.
+
+## Interactive Zero-Upload SRE & Statuspage Tools
+
+- [SLA Error-Budget & Burn-Rate Calculator (99.0%-99.999%)](https://allengoldon.github.io/saas-sla-statuspage-studio/tools/sla-error-budget-calculator/): Compute daily, weekly, monthly, quarterly, and annual downtime budgets and Google SRE multi-window burn rates.
+- [Incident Timeline -> MTTR/MTBF & Blameless Postmortem Generator](https://allengoldon.github.io/saas-sla-statuspage-studio/tools/mttr-postmortem-generator/): Convert incident timelines into TTD, MTTA, TTM, MTTR, MTBF, and exportable POSTMORTEM.md reports.
+- [Statuspage v2 / Slack / PagerDuty Webhook JSON Validator](https://allengoldon.github.io/saas-sla-statuspage-studio/tools/statuspage-webhook-validator/): Validate incident webhook schemas, ISO-8601 timestamps, and catch hardcoded Slack/PagerDuty secret leaks.
+
+## Autonomous Monitoring MCPs & Production Automation Kits
+
+- [SaaS & AI Statuspage Incident Radar MCP](https://github.com/allengoldon/saas-ai-statuspage-incident-radar-mcp): Monitor 21+ Cloud, AI & SaaS Statuspage v2 outage feeds, 30d SLA %, and MTTR via zero-clone uvx MCP.
+- [API Changelog & Breaking Monitor (Apify Store)](https://apify.com/devpulse_labs/api-changelog-breaking-monitor): Track upstream OpenAPI diffs, GitHub Releases, and changelogs for breaking changes before they hit production SLAs.
+- [OpsGuard Automation Pack ($29/$59)](https://havsoul.gumroad.com/l/opsguard-automation-pack): Production-grade n8n & Make anti-flap uptime/SSL alerting, webhook routing, and reconciliation workflows.
+- [DevSecOps & Vendor KYB Evidence Pack ($49/$99)](https://havsoul.gumroad.com/l/devsecops-evidence-pack): Zero-dependency security audit CLI, SOC 2 40Q bank, and white-label evidence dossiers.
+- [DevPulse All-Access B2B & MCP Bundle ($99/$149)](https://havsoul.gumroad.com/l/devpulse-all-access-bundle): Complete source code across flagship B2B kits + Unified Audit Runner + All Apify MCP bridges.

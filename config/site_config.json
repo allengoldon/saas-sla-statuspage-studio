@@ -1,0 +1,138 @@
+{
+  "site": {
+    "name": "DevPulse SaaS SLA & Statuspage Studio",
+    "short_name": "SLA & Statuspage Studio",
+    "tagline": "Zero-Upload SRE SLA Error-Budget Calculator (99.0%-99.999%), Incident Timeline MTTR/MTBF & Blameless Postmortem Markdown Generator, and Statuspage/Slack/PagerDuty Webhook JSON Validator",
+    "base_url": "https://allengoldon.github.io/saas-sla-statuspage-studio",
+    "repo_url": "https://github.com/allengoldon/saas-sla-statuspage-studio",
+    "author": "DevPulse Labs",
+    "apify_publisher": "devpulse_labs",
+    "apify_profile_url": "https://apify.com/devpulse_labs",
+    "csp": "default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; manifest-src 'self'; connect-src 'none'; base-uri 'self'; form-action 'self'"
+  },
+  "featured_products": [
+    {
+      "id": "saas-ai-statuspage-incident-radar-mcp",
+      "badge": "GitHub MCP · uvx Ready",
+      "title": "SaaS & AI Statuspage Incident Radar MCP",
+      "description": "Zero-PII Statuspage v2 outage, degraded component, 30d SLA & MTTR radar for 21+ Cloud, AI & SaaS vendors (OpenAI, Anthropic, Cloudflare, GitHub, Vercel, Supabase). Zero-clone uvx stdio & Hosted MCP.",
+      "url": "https://github.com/allengoldon/saas-ai-statuspage-incident-radar-mcp",
+      "secondary_url": "https://apify.com/devpulse_labs",
+      "secondary_label": "DevPulse Apify Store →",
+      "cta_label": "Get Statuspage MCP on GitHub →",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "id": "api-changelog-breaking-monitor",
+      "badge": "Live Apify Actor · PPE",
+      "title": "API Changelog & Breaking Monitor MCP",
+      "description": "Monitor upstream OpenAPI specs, GitHub Releases, RSS/Atom feeds, and HTML API changelogs for breaking changes before silent integration outages hit your SLA.",
+      "url": "https://apify.com/devpulse_labs/api-changelog-breaking-monitor",
+      "secondary_url": "https://mcp.apify.com/?actors=devpulse_labs/api-changelog-breaking-monitor",
+      "secondary_label": "Hosted MCP →",
+      "github_url": "https://github.com/allengoldon/api-changelog-breaking-monitor",
+      "cta_label": "Run API Changelog Actor →",
+      "rel": "sponsored noopener noreferrer"
+    },
+    {
+      "id": "opsguard-automation-pack",
+      "badge": "Gumroad Kit · $29 / $59",
+      "title": "OpsGuard Automation Pack (n8n & Make)",
+      "description": "Production-grade anti-flap uptime/SSL alerting, incident webhook routing, invoice/payout reconciliation, and AI Ops guardrail workflows with deterministic Python CLI validation.",
+      "url": "https://havsoul.gumroad.com/l/opsguard-automation-pack",
+      "cta_label": "Get OpsGuard Pack ($29/$59) →",
+      "rel": "sponsored noopener noreferrer"
+    },
+    {
+      "id": "devsecops-evidence-pack",
+      "badge": "Gumroad Kit · $49 / $99",
+      "title": "DevSecOps & Vendor KYB Evidence Pack",
+      "description": "Zero-dependency Python CLI auditing dependencies, TLS, SPF/DMARC/Headers, printable White-Label Security Evidence Dossiers, SOC 2 40Q bank, and GitHub Actions weekly gates.",
+      "url": "https://havsoul.gumroad.com/l/devsecops-evidence-pack",
+      "cta_label": "Get DevSecOps Pack ($49/$99) →",
+      "rel": "sponsored noopener noreferrer"
+    },
+    {
+      "id": "devpulse-all-access-bundle",
+      "badge": "All-Access Bundle · $99 / $149",
+      "title": "DevPulse All-Access B2B & MCP Bundle",
+      "description": "Save 60%+ with full source code across flagship B2B kits (OpsGuard, DevSecOps Evidence Pack, MCP Starter Kit, AI GEO Agency Kit) + Unified Audit Runner CLI + All Apify MCP bridges.",
+      "url": "https://havsoul.gumroad.com/l/devpulse-all-access-bundle",
+      "cta_label": "Get All-Access Bundle ($99/$149) →",
+      "rel": "sponsored noopener noreferrer"
+    },
+    {
+      "id": "n8n-workflow-json-auditor-studio",
+      "badge": "Free Companion Studio",
+      "title": "DevPulse n8n Workflow JSON Auditor Studio",
+      "description": "Inspect incident-alerting n8n workflow exports locally for broken edges, missing retryOnFail/continueErrorOutput branches, hardcoded webhook secrets, and Apify PPE cost.",
+      "url": "https://allengoldon.github.io/n8n-workflow-json-auditor-studio/",
+      "cta_label": "Open n8n Auditor Studio →",
+      "rel": "noopener noreferrer"
+    }
+  ],
+  "tools": [
+    {
+      "slug": "sla-error-budget-calculator",
+      "tab_id": "budget",
+      "default_tab": "budget",
+      "nav_label": "SLA Error Budget",
+      "seo_title": "99.0% to 99.999% SLA Downtime & Error-Budget Burn-Rate Calculator (Zero-Upload)",
+      "h1": "SLA Downtime & Error-Budget Burn-Rate Calculator (99.0%–99.999%)",
+      "description": "Compute exact daily, weekly, monthly, quarterly, and annual downtime budgets from 99.0% to 99.999% SLA, model multi-window SRE burn rates (14.4x/6x/3x/1x), and export CSV/Markdown tables locally.",
+      "intro": "Calculate exact monthly (30d / 30.4375d), quarterly (90d / 91.25d), and annual (365d / 365.25d) downtime allowances, track remaining error budget, and evaluate Google SRE multi-window burn-rate alerts — 100% locally with connect-src 'none'."
+    },
+    {
+      "slug": "mttr-postmortem-generator",
+      "tab_id": "postmortem",
+      "default_tab": "postmortem",
+      "nav_label": "MTTR & Postmortem",
+      "seo_title": "Incident Timeline to MTTR/MTBF & Blameless Postmortem Markdown Generator",
+      "h1": "Incident Timeline → MTTR/MTBF & Blameless Postmortem Markdown Generator",
+      "description": "Convert raw timestamped incident timelines or JSON event logs into TTD, MTTA, TTM, MTTR, MTBF, SLA impact, and a ready-to-share Blameless Postmortem Markdown report entirely in browser memory.",
+      "intro": "Paste timestamped incident logs or JSON events to compute TTD, MTTA, TTM, MTTR, MTBF, and error-budget consumption, then export a structured Blameless Postmortem Markdown report with zero server uploads."
+    },
+    {
+      "slug": "statuspage-webhook-validator",
+      "tab_id": "validator",
+      "default_tab": "validator",
+      "nav_label": "Webhook JSON Validator",
+      "seo_title": "Statuspage v2, Slack Block Kit & PagerDuty Events v2/v3 Webhook JSON Validator",
+      "h1": "Statuspage, Slack & PagerDuty Webhook JSON Validator",
+      "description": "Validate Atlassian Statuspage v2 summary/incident/webhook JSON, Slack Incoming Webhook Block Kit payloads, and PagerDuty Events API v2/v3 payloads locally while catching hardcoded webhook secret leaks.",
+      "intro": "Audit Statuspage v2, Slack, and PagerDuty incident webhook payloads for required schema fields, enum compliance, ISO-8601 timestamps, and accidental routing_key or webhook URL secret leaks strictly inside your browser."
+    }
+  ],
+  "sister_sites": [
+    {
+      "name": "DevPulse n8n Workflow JSON Auditor Studio",
+      "url": "https://allengoldon.github.io/n8n-workflow-json-auditor-studio/",
+      "summary": "Zero-upload n8n node-graph linter, secret scanner, retryOnFail + continueErrorOutput resilience scorer, and Apify PPE cost calculator."
+    },
+    {
+      "name": "DevPulse CSP & Security Headers Studio",
+      "url": "https://allengoldon.github.io/csp-security-headers-studio/",
+      "summary": "Zero-upload CSP builder, HTTP Security Header A+–F grader, RFC 9116 security.txt & 14-bot AI robots.txt studio."
+    },
+    {
+      "name": "DevPulse OpenAPI Diff Studio",
+      "url": "https://allengoldon.github.io/openapi-diff-studio/",
+      "summary": "Zero-upload OpenAPI 3.x, Swagger 2.0, JSON Schema & Webhook payload breaking-change diff checker."
+    },
+    {
+      "name": "DevPulse MCP Config Studio",
+      "url": "https://allengoldon.github.io/mcp-config-studio/",
+      "summary": "Zero-upload multi-client MCP Config Generator & JSON Validator for Claude Desktop, Cursor, Windsurf, VS Code & Cline."
+    },
+    {
+      "name": "DevPulse JSON Schema & Zod Studio",
+      "url": "https://allengoldon.github.io/json-schema-zod-studio/",
+      "summary": "Zero-upload JSON & YAML to JSON Schema Draft-2020-12, TypeScript, Zod, Pydantic v2 & TOON compactness studio."
+    },
+    {
+      "name": "DevPulse Tools Hub",
+      "url": "https://allengoldon.github.io/devpulse-tools/",
+      "summary": "Ecosystem portal for all 12 free zero-upload web suites, 19 MCP servers, and Chrome MV3 productivity extensions."
+    }
+  ]
+}

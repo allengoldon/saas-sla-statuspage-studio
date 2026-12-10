@@ -1,0 +1,17 @@
+{
+  "name": "DevPulse SaaS SLA & Statuspage Studio",
+  "short_name": "SLA & Statuspage Studio",
+  "description": "Zero-Upload SRE SLA Error-Budget Calculator (99.0%-99.999%), Incident Timeline MTTR/MTBF & Blameless Postmortem Markdown Generator, and Statuspage/Slack/PagerDuty Webhook JSON Validator",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#0f766e",
+  "icons": [
+    {
+      "src": "assets/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
