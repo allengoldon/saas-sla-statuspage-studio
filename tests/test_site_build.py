@@ -136,8 +136,14 @@ class TestSaasSlaStatuspageStudio(unittest.TestCase):
             self.assertIn(url, root_index, msg=f"Missing URL {url} in root index.html")
             self.assertIn(url, llms_txt, msg=f"Missing URL {url} in llms.txt")
 
-        for price in ("$29", "$59", "$49", "$99", "$149"):
-            self.assertIn(price, dist_index, msg=f"Missing price {price} in dist/index.html")
+        for price in ("$29", "$39", "$49", "$59", "$79", "$99", "$149"):
+            self.assertIn(price, dist_index, msg=f"Missing verified price {price} in dist/index.html")
+        self.assertIn("dp-compare-strip", dist_index)
+        self.assertIn("https://allengoldon.github.io/demos/devsecops-dockerfile-kev-sandbox.html", dist_index)
+        self.assertIn("https://allengoldon.github.io/guides/llm-api-pricing-finops-prompt-caching-cfo-guide.html", dist_index)
+        self.assertIn("https://allengoldon.github.io/guides/index.html", dist_index)
+        self.assertIn('"@type": "SoftwareApplication"', dist_index)
+        self.assertIn('"@type": "FAQPage"', dist_index)
 
         html_files = sorted(dist.rglob("*.html"))
         self.assertEqual(len(html_files), 8)

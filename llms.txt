@@ -8,10 +8,21 @@
 - [Incident Timeline -> MTTR/MTBF & Blameless Postmortem Generator](https://allengoldon.github.io/saas-sla-statuspage-studio/tools/mttr-postmortem-generator/): Convert incident timelines into TTD, MTTA, TTM, MTTR, MTBF, and exportable POSTMORTEM.md reports.
 - [Statuspage v2 / Slack / PagerDuty Webhook JSON Validator](https://allengoldon.github.io/saas-sla-statuspage-studio/tools/statuspage-webhook-validator/): Validate incident webhook schemas, ISO-8601 timestamps, and catch hardcoded Slack/PagerDuty secret leaks.
 
-## Autonomous Monitoring MCPs & Production Automation Kits
+## Interactive Sandboxes, Playbooks & White-Label Previews
 
-- [SaaS & AI Statuspage Incident Radar MCP](https://github.com/allengoldon/saas-ai-statuspage-incident-radar-mcp): Monitor 21+ Cloud, AI & SaaS Statuspage v2 outage feeds, 30d SLA %, and MTTR via zero-clone uvx MCP.
+- [Live White-Label AI FinOps & Provider SLA CFO Dossier Preview](https://allengoldon.github.io/previews/ai-finops-cfo-sla-dossier.html): Interactive Print-to-PDF executive SLA & FinOps deliverable.
+- [DevSecOps Dockerfile & CISA KEV 4-Tier SLA Sandbox](https://allengoldon.github.io/demos/devsecops-dockerfile-kev-sandbox.html): Zero-upload Dockerfile supply-chain linter with SARIF 2.1.0 export.
+- [Local CSV & Invoice Auditor Sandbox](https://allengoldon.github.io/demos/local-csv-invoice-auditor-sandbox.html): Zero-upload browser CSV duplicate and formula-injection auditor.
+- [LLM FinOps & Prompt Caching CFO Guide](https://allengoldon.github.io/guides/llm-api-pricing-finops-prompt-caching-cfo-guide.html): Token economics, caching break-even math, and provider SLA budgeting.
+- [OpenAPI Breaking-Change CI PR Gate Guide](https://allengoldon.github.io/guides/openapi-breaking-change-ci-pr-gate-guide.html): Prevent silent upstream API breakages from burning error budgets.
+- [DevPulse Technical Playbooks Directory (8 Guides)](https://allengoldon.github.io/guides/index.html): Complete index of SRE, FinOps, DevSecOps, GEO, MCP, and E-Invoice guides.
+
+## Autonomous Monitoring MCPs (23 Live on Apify) & Production Automation Kits
+
+- [SaaS & AI Statuspage Incident Radar MCP (Apify)](https://apify.com/devpulse_labs/saas-ai-statuspage-incident-radar-mcp): Monitor 21+ Cloud, AI & SaaS Statuspage v2 outage feeds, 30d SLA %, and MTTR via Apify Hosted MCP.
+- [SaaS & AI Statuspage Incident Radar MCP (GitHub uvx)](https://github.com/allengoldon/saas-ai-statuspage-incident-radar-mcp): Open-source zero-clone uvx MCP repository.
 - [API Changelog & Breaking Monitor (Apify Store)](https://apify.com/devpulse_labs/api-changelog-breaking-monitor): Track upstream OpenAPI diffs, GitHub Releases, and changelogs for breaking changes before they hit production SLAs.
-- [OpsGuard Automation Pack ($29/$59)](https://havsoul.gumroad.com/l/opsguard-automation-pack): Production-grade n8n & Make anti-flap uptime/SSL alerting, webhook routing, and reconciliation workflows.
-- [DevSecOps & Vendor KYB Evidence Pack ($49/$99)](https://havsoul.gumroad.com/l/devsecops-evidence-pack): Zero-dependency security audit CLI, SOC 2 40Q bank, and white-label evidence dossiers.
-- [DevPulse All-Access B2B & MCP Bundle ($99/$149)](https://havsoul.gumroad.com/l/devpulse-all-access-bundle): Complete source code across flagship B2B kits + Unified Audit Runner + All Apify MCP bridges.
+- [AI Engineering FinOps & Provider SLA Control Pack ($39 Solo / $79 Team)](https://havsoul.gumroad.com/l/ai-finops-provider-sla-control-pack): Automated provider SLA scoring, LLM token-cost governance, printable CFO HTML/PDF dossier & CI gates.
+- [OpsGuard Automation Pack ($29/$49/$79)](https://havsoul.gumroad.com/l/opsguard-automation-pack): Production-grade n8n & Make anti-flap uptime/SSL alerting, webhook routing, and reconciliation workflows.
+- [DevSecOps & Vendor KYB Evidence Pack ($29 Solo / $59 Team)](https://havsoul.gumroad.com/l/devsecops-evidence-pack): Zero-dependency security audit CLI, SOC 2 40Q bank, and white-label evidence dossiers.
+- [DevPulse All-Access B2B & MCP Bundle ($99 Solo / $149 Agency)](https://havsoul.gumroad.com/l/devpulse-all-access-bundle): Complete source code across flagship B2B kits + Unified Audit Runner + All-23 Apify MCP bridges.

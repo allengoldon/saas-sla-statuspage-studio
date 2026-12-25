@@ -12,6 +12,7 @@
   <link rel="manifest" href="../../manifest.webmanifest">
   <link rel="stylesheet" href="../../assets/styles.css">
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Statuspage v2, Slack Block Kit & PagerDuty Events v2/v3 Webhook JSON Validator", "url": "https://allengoldon.github.io/saas-sla-statuspage-studio/tools/statuspage-webhook-validator/", "applicationCategory": "DeveloperApplication", "operatingSystem": "Any", "description": "Validate Atlassian Statuspage v2 summary/incident/webhook JSON, Slack Incoming Webhook Block Kit payloads, and PagerDuty Events API v2/v3 payloads locally while catching hardcoded webhook secret leaks.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Does Webhook JSON Validator work completely offline with zero external trackers?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Every calculation and JSON schema check executes locally in your browser under connect-src 'none' with zero external CDNs."}}, {"@type": "Question", "name": "How can teams monitor 21+ upstream Cloud and AI Statuspages automatically?", "acceptedAnswer": {"@type": "Answer", "text": "Connect our live SaaS & AI Statuspage Incident Radar MCP on Apify or use the AI FinOps & Provider SLA Control Pack ($39 Solo / $79 Team) for printable CFO SLA dossiers and CI gates."}}]}</script>
 </head>
 <body data-tool-page="validator">
   <header class="topbar">
@@ -358,6 +359,37 @@
       </div>
     </div>
   </section>
+  <aside class="dp-compare-strip" aria-label="Free Browser SRE Studio vs Commercial FinOps, SLA and OpsGuard Packs">
+    <div class="dp-compare-head">
+      <span class="dp-compare-kicker">Free Browser SRE Studio vs. Automated SLA, FinOps &amp; Incident Control Packs</span>
+      <span class="dp-compare-anchor">One-time purchase · Zero recurring SaaS · All-Access Bundle $99 Solo / $149 Agency</span>
+    </div>
+    <div class="dp-compare-grid">
+      <div class="dp-compare-col">
+        <h3>Free Browser Studio ($0 · Right Here)</h3>
+        <p>Single-service 99.0%–99.999% SLA error-budget math, MTTR/MTBF <code>POSTMORTEM.md</code> export, and Statuspage/Slack/PagerDuty JSON validation locally (<code>connect-src 'none'</code>).</p>
+      </div>
+      <div class="dp-compare-col dp-compare-col-pro">
+        <h3>AI FinOps &amp; SLA Pack ($39 / $79) · OpsGuard ($29/$49/$79) · DevSecOps ($29 / $59)</h3>
+        <p>Automated multi-vendor Statuspage v2 SLA scoring CLI, anti-flap uptime/SSL alerting workflows, printable white-label CFO SLA/FinOps PDF dossiers, and CI budget/SLA gates.</p>
+      </div>
+    </div>
+    <div class="dp-compare-actions">
+      <a class="dp-compare-btn dp-compare-btn-primary" href="https://allengoldon.github.io/previews/ai-finops-cfo-sla-dossier.html" target="_blank" rel="noopener noreferrer">Preview Printable SLA &amp; FinOps Dossier</a>
+      <a class="dp-compare-btn" href="https://havsoul.gumroad.com/l/ai-finops-provider-sla-control-pack" target="_blank" rel="sponsored noopener noreferrer">AI FinOps &amp; SLA Pack ($39 / $79)</a>
+      <a class="dp-compare-btn" href="https://havsoul.gumroad.com/l/opsguard-automation-pack" target="_blank" rel="sponsored noopener noreferrer">OpsGuard ($29 / $49 / $79)</a>
+      <a class="dp-compare-btn" href="https://havsoul.gumroad.com/l/devsecops-evidence-pack" target="_blank" rel="sponsored noopener noreferrer">DevSecOps Pack ($29 / $59)</a>
+      <a class="dp-compare-btn" href="https://havsoul.gumroad.com/l/devpulse-all-access-bundle" target="_blank" rel="sponsored noopener noreferrer">All-Access Bundle ($99 / $149)</a>
+    </div>
+    <div class="dp-compare-guides">
+      <strong>Interactive Sandboxes &amp; SRE / FinOps Playbooks:</strong>
+      <a href="https://allengoldon.github.io/guides/llm-api-pricing-finops-prompt-caching-cfo-guide.html" target="_blank" rel="noopener noreferrer">LLM FinOps &amp; Caching CFO Guide</a> ·
+      <a href="https://allengoldon.github.io/guides/openapi-breaking-change-ci-pr-gate-guide.html" target="_blank" rel="noopener noreferrer">OpenAPI Breaking-Change CI Gate Guide</a> ·
+      <a href="https://allengoldon.github.io/demos/devsecops-dockerfile-kev-sandbox.html" target="_blank" rel="noopener noreferrer">Dockerfile &amp; CISA KEV SLA Sandbox</a> ·
+      <a href="https://allengoldon.github.io/demos/local-csv-invoice-auditor-sandbox.html" target="_blank" rel="noopener noreferrer">CSV Invoice Auditor Sandbox</a> ·
+      <a href="https://allengoldon.github.io/guides/index.html" target="_blank" rel="noopener noreferrer">All 8 Playbooks →</a>
+    </div>
+  </aside>
   <section aria-label="Production SRE Automation Packs, Statuspage MCP and DevSecOps Tooling">
     <h2 class="section-heading">Automate Vendor Outage Monitoring, OpsGuard Alerting &amp; DevSecOps Evidence</h2>
     <div class="grid-3">
@@ -385,23 +417,23 @@
       </article>
       <article class="cta-card">
         <div>
-          <span class="pill">Gumroad Kit · $29 / $59</span>
+          <span class="pill">Gumroad Kit · $29 / $49 / $79</span>
           <h3>OpsGuard Automation Pack (n8n &amp; Make)</h3>
           <p>Production-grade anti-flap uptime/SSL alerting, incident webhook routing, invoice/payout reconciliation, and AI Ops guardrail workflows with deterministic Python CLI validation.</p>
         </div>
         <div class="btn-group">
-          <a class="btn btn-primary btn-sm" href="https://havsoul.gumroad.com/l/opsguard-automation-pack" target="_blank" rel="sponsored noopener noreferrer">Get OpsGuard Pack ($29/$59) →</a>
+          <a class="btn btn-primary btn-sm" href="https://havsoul.gumroad.com/l/opsguard-automation-pack" target="_blank" rel="sponsored noopener noreferrer">Get OpsGuard Pack ($29/$49/$79) →</a>
           
         </div>
       </article>
       <article class="cta-card">
         <div>
-          <span class="pill">Gumroad Kit · $49 / $99</span>
+          <span class="pill">Gumroad Kit · $29 / $59</span>
           <h3>DevSecOps &amp; Vendor KYB Evidence Pack</h3>
           <p>Zero-dependency Python CLI auditing dependencies, TLS, SPF/DMARC/Headers, printable White-Label Security Evidence Dossiers, SOC 2 40Q bank, and GitHub Actions weekly gates.</p>
         </div>
         <div class="btn-group">
-          <a class="btn btn-primary btn-sm" href="https://havsoul.gumroad.com/l/devsecops-evidence-pack" target="_blank" rel="sponsored noopener noreferrer">Get DevSecOps Pack ($49/$99) →</a>
+          <a class="btn btn-primary btn-sm" href="https://havsoul.gumroad.com/l/devsecops-evidence-pack" target="_blank" rel="sponsored noopener noreferrer">Get DevSecOps Pack ($29/$59) →</a>
           
         </div>
       </article>
@@ -453,13 +485,13 @@
             <td><strong>Burn-Rate Alerting</strong></td>
             <td><code>14.4x (1h/5m)</code> · <code>6x (6h/30m)</code> · <code>3x (24h/2h)</code></td>
             <td>Page before consuming &gt;2%–5% monthly budget</td>
-            <td><a href="https://havsoul.gumroad.com/l/opsguard-automation-pack" target="_blank" rel="sponsored noopener noreferrer">OpsGuard Automation Pack ($29/$59)</a></td>
+            <td><a href="https://havsoul.gumroad.com/l/opsguard-automation-pack" target="_blank" rel="sponsored noopener noreferrer">OpsGuard Automation Pack ($29/$49/$79)</a></td>
           </tr>
           <tr>
             <td><strong>MTTR &amp; MTBF</strong></td>
             <td><code>MTTR = Resolve - Start</code> · <code>MTBF = Uptime / Incidents</code></td>
             <td>Zero-blame <code>POSTMORTEM.md</code> within 24h</td>
-            <td><a href="https://havsoul.gumroad.com/l/devsecops-evidence-pack" target="_blank" rel="sponsored noopener noreferrer">DevSecOps Evidence Pack ($49/$99)</a></td>
+            <td><a href="https://havsoul.gumroad.com/l/devsecops-evidence-pack" target="_blank" rel="sponsored noopener noreferrer">DevSecOps Evidence Pack ($29/$59)</a></td>
           </tr>
           <tr>
             <td><strong>Upstream Change Radar</strong></td>
@@ -478,7 +510,10 @@
       <div class="dp-wl-actions">
         <a class="dp-wl-btn dp-wl-btn-primary" href="https://allengoldon.github.io/previews/ai-finops-cfo-sla-dossier.html" target="_blank" rel="noopener noreferrer">Preview Live SLA &amp; FinOps Dossier</a>
         <a class="dp-wl-btn" href="https://havsoul.gumroad.com/l/ai-finops-provider-sla-control-pack" target="_blank" rel="noopener noreferrer">AI FinOps &amp; SLA Control Pack ($39 / $79)</a>
+        <a class="dp-wl-btn" href="https://allengoldon.github.io/guides/llm-api-pricing-finops-prompt-caching-cfo-guide.html" target="_blank" rel="noopener noreferrer">LLM FinOps &amp; Caching Playbook</a>
+        <a class="dp-wl-btn" href="https://allengoldon.github.io/demos/devsecops-dockerfile-kev-sandbox.html" target="_blank" rel="noopener noreferrer">Dockerfile &amp; KEV Sandbox</a>
         <a class="dp-wl-btn" href="https://github.com/marketplace/actions/devpulse-ai-ready-pr-gate" target="_blank" rel="noopener noreferrer">GitHub Marketplace PR Gate (Free)</a>
+        <a class="dp-wl-btn" href="https://allengoldon.github.io/guides/index.html" target="_blank" rel="noopener noreferrer">All 8 Playbooks</a>
         <a class="dp-wl-btn" href="https://havsoul.gumroad.com/l/devpulse-all-access-bundle" target="_blank" rel="noopener noreferrer">All-Access Bundle ($99 / $149)</a>
       </div>
     </section>
@@ -491,8 +526,8 @@
         <a href="../../privacy/">Zero-Upload Privacy</a>
         <a href="https://github.com/allengoldon/saas-ai-statuspage-incident-radar-mcp" target="_blank" rel="noopener noreferrer">Statuspage Radar MCP</a>
         <a href="https://apify.com/devpulse_labs/api-changelog-breaking-monitor" target="_blank" rel="sponsored noopener noreferrer">API Changelog Monitor</a>
-        <a href="https://havsoul.gumroad.com/l/opsguard-automation-pack" target="_blank" rel="sponsored noopener noreferrer">OpsGuard ($29/$59)</a>
-        <a href="https://havsoul.gumroad.com/l/devsecops-evidence-pack" target="_blank" rel="sponsored noopener noreferrer">DevSecOps ($49/$99)</a>
+        <a href="https://havsoul.gumroad.com/l/opsguard-automation-pack" target="_blank" rel="sponsored noopener noreferrer">OpsGuard ($29/$49/$79)</a>
+        <a href="https://havsoul.gumroad.com/l/devsecops-evidence-pack" target="_blank" rel="sponsored noopener noreferrer">DevSecOps ($29/$59)</a>
         <a href="https://havsoul.gumroad.com/l/devpulse-all-access-bundle" target="_blank" rel="sponsored noopener noreferrer">All-Access ($99/$149)</a>
       </div>
     </div>

@@ -381,6 +381,40 @@ def render_workbench_html(default_tab: str = "budget") -> str:
   </section>"""
 
 
+def render_result_compare_strip() -> str:
+    return """  <aside class="dp-compare-strip" aria-label="Free Browser SRE Studio vs Commercial FinOps, SLA and OpsGuard Packs">
+    <div class="dp-compare-head">
+      <span class="dp-compare-kicker">Free Browser SRE Studio vs. Automated SLA, FinOps &amp; Incident Control Packs</span>
+      <span class="dp-compare-anchor">One-time purchase · Zero recurring SaaS · All-Access Bundle $99 Solo / $149 Agency</span>
+    </div>
+    <div class="dp-compare-grid">
+      <div class="dp-compare-col">
+        <h3>Free Browser Studio ($0 · Right Here)</h3>
+        <p>Single-service 99.0%–99.999% SLA error-budget math, MTTR/MTBF <code>POSTMORTEM.md</code> export, and Statuspage/Slack/PagerDuty JSON validation locally (<code>connect-src 'none'</code>).</p>
+      </div>
+      <div class="dp-compare-col dp-compare-col-pro">
+        <h3>AI FinOps &amp; SLA Pack ($39 / $79) · OpsGuard ($29/$49/$79) · DevSecOps ($29 / $59)</h3>
+        <p>Automated multi-vendor Statuspage v2 SLA scoring CLI, anti-flap uptime/SSL alerting workflows, printable white-label CFO SLA/FinOps PDF dossiers, and CI budget/SLA gates.</p>
+      </div>
+    </div>
+    <div class="dp-compare-actions">
+      <a class="dp-compare-btn dp-compare-btn-primary" href="https://allengoldon.github.io/previews/ai-finops-cfo-sla-dossier.html" target="_blank" rel="noopener noreferrer">Preview Printable SLA &amp; FinOps Dossier</a>
+      <a class="dp-compare-btn" href="https://havsoul.gumroad.com/l/ai-finops-provider-sla-control-pack" target="_blank" rel="sponsored noopener noreferrer">AI FinOps &amp; SLA Pack ($39 / $79)</a>
+      <a class="dp-compare-btn" href="https://havsoul.gumroad.com/l/opsguard-automation-pack" target="_blank" rel="sponsored noopener noreferrer">OpsGuard ($29 / $49 / $79)</a>
+      <a class="dp-compare-btn" href="https://havsoul.gumroad.com/l/devsecops-evidence-pack" target="_blank" rel="sponsored noopener noreferrer">DevSecOps Pack ($29 / $59)</a>
+      <a class="dp-compare-btn" href="https://havsoul.gumroad.com/l/devpulse-all-access-bundle" target="_blank" rel="sponsored noopener noreferrer">All-Access Bundle ($99 / $149)</a>
+    </div>
+    <div class="dp-compare-guides">
+      <strong>Interactive Sandboxes &amp; SRE / FinOps Playbooks:</strong>
+      <a href="https://allengoldon.github.io/guides/llm-api-pricing-finops-prompt-caching-cfo-guide.html" target="_blank" rel="noopener noreferrer">LLM FinOps &amp; Caching CFO Guide</a> ·
+      <a href="https://allengoldon.github.io/guides/openapi-breaking-change-ci-pr-gate-guide.html" target="_blank" rel="noopener noreferrer">OpenAPI Breaking-Change CI Gate Guide</a> ·
+      <a href="https://allengoldon.github.io/demos/devsecops-dockerfile-kev-sandbox.html" target="_blank" rel="noopener noreferrer">Dockerfile &amp; CISA KEV SLA Sandbox</a> ·
+      <a href="https://allengoldon.github.io/demos/local-csv-invoice-auditor-sandbox.html" target="_blank" rel="noopener noreferrer">CSV Invoice Auditor Sandbox</a> ·
+      <a href="https://allengoldon.github.io/guides/index.html" target="_blank" rel="noopener noreferrer">All 8 Playbooks →</a>
+    </div>
+  </aside>"""
+
+
 def render_ctas_section(products: list[dict[str, Any]]) -> str:
     cards: list[str] = []
     for item in products:
@@ -437,13 +471,13 @@ def render_sre_reference_section() -> str:
             <td><strong>Burn-Rate Alerting</strong></td>
             <td><code>14.4x (1h/5m)</code> · <code>6x (6h/30m)</code> · <code>3x (24h/2h)</code></td>
             <td>Page before consuming &gt;2%–5% monthly budget</td>
-            <td><a href="https://havsoul.gumroad.com/l/opsguard-automation-pack" target="_blank" rel="sponsored noopener noreferrer">OpsGuard Automation Pack ($29/$59)</a></td>
+            <td><a href="https://havsoul.gumroad.com/l/opsguard-automation-pack" target="_blank" rel="sponsored noopener noreferrer">OpsGuard Automation Pack ($29/$49/$79)</a></td>
           </tr>
           <tr>
             <td><strong>MTTR &amp; MTBF</strong></td>
             <td><code>MTTR = Resolve - Start</code> · <code>MTBF = Uptime / Incidents</code></td>
             <td>Zero-blame <code>POSTMORTEM.md</code> within 24h</td>
-            <td><a href="https://havsoul.gumroad.com/l/devsecops-evidence-pack" target="_blank" rel="sponsored noopener noreferrer">DevSecOps Evidence Pack ($49/$99)</a></td>
+            <td><a href="https://havsoul.gumroad.com/l/devsecops-evidence-pack" target="_blank" rel="sponsored noopener noreferrer">DevSecOps Evidence Pack ($29/$59)</a></td>
           </tr>
           <tr>
             <td><strong>Upstream Change Radar</strong></td>
@@ -553,7 +587,10 @@ def render_shell(
       <div class="dp-wl-actions">
         <a class="dp-wl-btn dp-wl-btn-primary" href="https://allengoldon.github.io/previews/ai-finops-cfo-sla-dossier.html" target="_blank" rel="noopener noreferrer">Preview Live SLA &amp; FinOps Dossier</a>
         <a class="dp-wl-btn" href="https://havsoul.gumroad.com/l/ai-finops-provider-sla-control-pack" target="_blank" rel="noopener noreferrer">AI FinOps &amp; SLA Control Pack ($39 / $79)</a>
+        <a class="dp-wl-btn" href="https://allengoldon.github.io/guides/llm-api-pricing-finops-prompt-caching-cfo-guide.html" target="_blank" rel="noopener noreferrer">LLM FinOps &amp; Caching Playbook</a>
+        <a class="dp-wl-btn" href="https://allengoldon.github.io/demos/devsecops-dockerfile-kev-sandbox.html" target="_blank" rel="noopener noreferrer">Dockerfile &amp; KEV Sandbox</a>
         <a class="dp-wl-btn" href="https://github.com/marketplace/actions/devpulse-ai-ready-pr-gate" target="_blank" rel="noopener noreferrer">GitHub Marketplace PR Gate (Free)</a>
+        <a class="dp-wl-btn" href="https://allengoldon.github.io/guides/index.html" target="_blank" rel="noopener noreferrer">All 8 Playbooks</a>
         <a class="dp-wl-btn" href="https://havsoul.gumroad.com/l/devpulse-all-access-bundle" target="_blank" rel="noopener noreferrer">All-Access Bundle ($99 / $149)</a>
       </div>
     </section>
@@ -566,8 +603,8 @@ def render_shell(
         <a href="{html.escape(privacy_href)}">Zero-Upload Privacy</a>
         <a href="https://github.com/allengoldon/saas-ai-statuspage-incident-radar-mcp" target="_blank" rel="noopener noreferrer">Statuspage Radar MCP</a>
         <a href="https://apify.com/devpulse_labs/api-changelog-breaking-monitor" target="_blank" rel="sponsored noopener noreferrer">API Changelog Monitor</a>
-        <a href="https://havsoul.gumroad.com/l/opsguard-automation-pack" target="_blank" rel="sponsored noopener noreferrer">OpsGuard ($29/$59)</a>
-        <a href="https://havsoul.gumroad.com/l/devsecops-evidence-pack" target="_blank" rel="sponsored noopener noreferrer">DevSecOps ($49/$99)</a>
+        <a href="https://havsoul.gumroad.com/l/opsguard-automation-pack" target="_blank" rel="sponsored noopener noreferrer">OpsGuard ($29/$49/$79)</a>
+        <a href="https://havsoul.gumroad.com/l/devsecops-evidence-pack" target="_blank" rel="sponsored noopener noreferrer">DevSecOps ($29/$59)</a>
         <a href="https://havsoul.gumroad.com/l/devpulse-all-access-bundle" target="_blank" rel="sponsored noopener noreferrer">All-Access ($99/$149)</a>
       </div>
     </div>
@@ -596,6 +633,7 @@ def build_home_body(cfg: dict[str, Any]) -> str:
     </div>
   </section>""",
             render_workbench_html("budget"),
+            render_result_compare_strip(),
             render_ctas_section(cfg["featured_products"]),
             render_sre_reference_section(),
             render_sister_sites_section(cfg["sister_sites"]),
@@ -611,6 +649,7 @@ def build_tool_page_body(cfg: dict[str, Any], tool: dict[str, Any]) -> str:
     <p>{html.escape(tool['intro'])}</p>
   </section>""",
             render_workbench_html(tool["default_tab"]),
+            render_result_compare_strip(),
             render_ctas_section(cfg["featured_products"]),
             render_sre_reference_section(),
         ]
@@ -640,7 +679,7 @@ def build_info_pages(cfg: dict[str, Any]) -> dict[str, dict[str, str]]:
     </article>
     <article class="card">
       <h2 class="pane-title">3. Webhook Validation &amp; Live Radars</h2>
-      <p class="muted-small">Audits Statuspage v2, Slack, and PagerDuty webhooks locally and pairs with <a href="https://github.com/allengoldon/saas-ai-statuspage-incident-radar-mcp" target="_blank" rel="noopener noreferrer">SaaS &amp; AI Statuspage Incident Radar MCP</a>, <a href="https://apify.com/devpulse_labs/api-changelog-breaking-monitor" target="_blank" rel="sponsored noopener noreferrer">API Changelog Monitor</a>, <a href="https://havsoul.gumroad.com/l/opsguard-automation-pack" target="_blank" rel="sponsored noopener noreferrer">OpsGuard ($29/$59)</a>, and <a href="https://havsoul.gumroad.com/l/devsecops-evidence-pack" target="_blank" rel="sponsored noopener noreferrer">DevSecOps Evidence Pack ($49/$99)</a>.</p>
+      <p class="muted-small">Audits Statuspage v2, Slack, and PagerDuty webhooks locally and pairs with <a href="https://github.com/allengoldon/saas-ai-statuspage-incident-radar-mcp" target="_blank" rel="noopener noreferrer">SaaS &amp; AI Statuspage Incident Radar MCP</a>, <a href="https://apify.com/devpulse_labs/api-changelog-breaking-monitor" target="_blank" rel="sponsored noopener noreferrer">API Changelog Monitor</a>, <a href="https://havsoul.gumroad.com/l/opsguard-automation-pack" target="_blank" rel="sponsored noopener noreferrer">OpsGuard ($29/$49/$79)</a>, and <a href="https://havsoul.gumroad.com/l/devsecops-evidence-pack" target="_blank" rel="sponsored noopener noreferrer">DevSecOps Evidence Pack ($29/$59)</a>.</p>
     </article>
   </section>""",
                     render_ctas_section(cfg["featured_products"]),
@@ -667,7 +706,7 @@ def build_info_pages(cfg: dict[str, Any]) -> dict[str, dict[str, str]]:
         },
         "contact": {
             "title": f"Contact & SRE Automation Kits — {site['name']}",
-            "description": "Connect with DevPulse Labs, install the SaaS & AI Statuspage Incident Radar MCP, run API Changelog Monitor on Apify, or license OpsGuard ($29/$59), DevSecOps Evidence Pack ($49/$99), and All-Access Bundle ($99/$149).",
+            "description": "Connect with DevPulse Labs, install the SaaS & AI Statuspage Incident Radar MCP, run API Changelog Monitor on Apify, or license AI FinOps ($39/$79), OpsGuard ($29/$49/$79), DevSecOps Evidence Pack ($29/$59), and All-Access Bundle ($99/$149).",
             "body": "\n".join(
                 [
                     """  <section class="hero">
@@ -680,8 +719,9 @@ def build_info_pages(cfg: dict[str, Any]) -> dict[str, dict[str, str]]:
       <li><strong>GitHub Issues &amp; Source:</strong> <a href="https://github.com/allengoldon/saas-sla-statuspage-studio/issues" target="_blank" rel="noopener noreferrer">allengoldon/saas-sla-statuspage-studio Issues</a></li>
       <li><strong>SaaS &amp; AI Statuspage Incident Radar MCP:</strong> <a href="https://github.com/allengoldon/saas-ai-statuspage-incident-radar-mcp" target="_blank" rel="noopener noreferrer">github.com/allengoldon/saas-ai-statuspage-incident-radar-mcp</a></li>
       <li><strong>API Changelog &amp; Breaking Monitor (Apify):</strong> <a href="https://apify.com/devpulse_labs/api-changelog-breaking-monitor" target="_blank" rel="sponsored noopener noreferrer">apify.com/devpulse_labs/api-changelog-breaking-monitor</a></li>
-      <li><strong>OpsGuard Automation Pack ($29/$59):</strong> <a href="https://havsoul.gumroad.com/l/opsguard-automation-pack" target="_blank" rel="sponsored noopener noreferrer">havsoul.gumroad.com/l/opsguard-automation-pack</a></li>
-      <li><strong>DevSecOps &amp; Vendor KYB Evidence Pack ($49/$99):</strong> <a href="https://havsoul.gumroad.com/l/devsecops-evidence-pack" target="_blank" rel="sponsored noopener noreferrer">havsoul.gumroad.com/l/devsecops-evidence-pack</a></li>
+      <li><strong>AI FinOps &amp; Provider SLA Control Pack ($39/$79):</strong> <a href="https://havsoul.gumroad.com/l/ai-finops-provider-sla-control-pack" target="_blank" rel="sponsored noopener noreferrer">havsoul.gumroad.com/l/ai-finops-provider-sla-control-pack</a></li>
+      <li><strong>OpsGuard Automation Pack ($29/$49/$79):</strong> <a href="https://havsoul.gumroad.com/l/opsguard-automation-pack" target="_blank" rel="sponsored noopener noreferrer">havsoul.gumroad.com/l/opsguard-automation-pack</a></li>
+      <li><strong>DevSecOps &amp; Vendor KYB Evidence Pack ($29/$59):</strong> <a href="https://havsoul.gumroad.com/l/devsecops-evidence-pack" target="_blank" rel="sponsored noopener noreferrer">havsoul.gumroad.com/l/devsecops-evidence-pack</a></li>
       <li><strong>DevPulse All-Access B2B &amp; MCP Bundle ($99/$149):</strong> <a href="https://havsoul.gumroad.com/l/devpulse-all-access-bundle" target="_blank" rel="sponsored noopener noreferrer">havsoul.gumroad.com/l/devpulse-all-access-bundle</a></li>
     </ul>
   </section>""",
@@ -744,7 +784,7 @@ def build_site(project_root: Path = PROJECT_ROOT) -> dict[str, Any]:
     home_ld = [
         {
             "@context": "https://schema.org",
-            "@type": "WebApplication",
+            "@type": "SoftwareApplication",
             "name": site["name"],
             "url": home_canonical,
             "applicationCategory": "DeveloperApplication",
@@ -752,7 +792,29 @@ def build_site(project_root: Path = PROJECT_ROOT) -> dict[str, Any]:
             "description": site["tagline"],
             "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
             "publisher": {"@type": "Organization", "name": site["author"]},
-        }
+        },
+        {
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "mainEntity": [
+                {
+                    "@type": "Question",
+                    "name": "Are incident timelines, postmortem drafts, or PagerDuty webhook keys ever uploaded to a server?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "No. Strict Content-Security-Policy default-src 'none'; connect-src 'none' locks all SLA math, MTTR/MTBF calculations, and webhook validation strictly inside local browser memory.",
+                    },
+                },
+                {
+                    "@type": "Question",
+                    "name": "How much monthly downtime does a 99.95% SLA allow over a 30-day billing window?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "A 99.95% SLA allows exactly 21 minutes and 36 seconds (21.60 minutes) of downtime per 30-day month, while 99.99% allows 4 minutes and 19.2 seconds.",
+                    },
+                },
+            ],
+        },
     ]
     write_text(
         dist / "index.html",
@@ -782,7 +844,29 @@ def build_site(project_root: Path = PROJECT_ROOT) -> dict[str, Any]:
                 "operatingSystem": "Any",
                 "description": tool["description"],
                 "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
-            }
+            },
+            {
+                "@context": "https://schema.org",
+                "@type": "FAQPage",
+                "mainEntity": [
+                    {
+                        "@type": "Question",
+                        "name": f"Does {tool['nav_label']} work completely offline with zero external trackers?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Yes. Every calculation and JSON schema check executes locally in your browser under connect-src 'none' with zero external CDNs.",
+                        },
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "How can teams monitor 21+ upstream Cloud and AI Statuspages automatically?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Connect our live SaaS & AI Statuspage Incident Radar MCP on Apify or use the AI FinOps & Provider SLA Control Pack ($39 Solo / $79 Team) for printable CFO SLA dossiers and CI gates.",
+                        },
+                    },
+                ],
+            },
         ]
         write_text(
             dist / "tools" / tool["slug"] / "index.html",
@@ -851,7 +935,10 @@ def build_site(project_root: Path = PROJECT_ROOT) -> dict[str, Any]:
         ),
     )
 
-    sitemap_entries = "\n".join(f"  <url><loc>{html.escape(u)}</loc></url>" for u in sitemap_urls)
+    today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+    sitemap_entries = "\n".join(
+        f"  <url><loc>{html.escape(u)}</loc><lastmod>{today}</lastmod></url>" for u in sitemap_urls
+    )
     write_text(
         dist / "sitemap.xml",
         '<?xml version="1.0" encoding="UTF-8"?>\n'
@@ -868,6 +955,10 @@ def build_site(project_root: Path = PROJECT_ROOT) -> dict[str, Any]:
         "User-agent: ChatGPT-User\nAllow: /\n\n"
         "User-agent: PerplexityBot\nAllow: /\n\n"
         "User-agent: Claude-SearchBot\nAllow: /\n\n"
+        "User-agent: Claude-Web\nAllow: /\n\n"
+        "User-agent: Google-Extended\nAllow: /\n\n"
+        "User-agent: GPTBot\nAllow: /\n\n"
+        "User-agent: ClaudeBot\nAllow: /\n\n"
         f"Sitemap: {base_url}/sitemap.xml\n"
     )
     write_text(dist / "robots.txt", robots_content)
@@ -879,12 +970,21 @@ def build_site(project_root: Path = PROJECT_ROOT) -> dict[str, Any]:
         f"- [SLA Error-Budget & Burn-Rate Calculator (99.0%-99.999%)]({base_url}/tools/sla-error-budget-calculator/): Compute daily, weekly, monthly, quarterly, and annual downtime budgets and Google SRE multi-window burn rates.\n"
         f"- [Incident Timeline -> MTTR/MTBF & Blameless Postmortem Generator]({base_url}/tools/mttr-postmortem-generator/): Convert incident timelines into TTD, MTTA, TTM, MTTR, MTBF, and exportable POSTMORTEM.md reports.\n"
         f"- [Statuspage v2 / Slack / PagerDuty Webhook JSON Validator]({base_url}/tools/statuspage-webhook-validator/): Validate incident webhook schemas, ISO-8601 timestamps, and catch hardcoded Slack/PagerDuty secret leaks.\n\n"
-        "## Autonomous Monitoring MCPs & Production Automation Kits\n\n"
-        "- [SaaS & AI Statuspage Incident Radar MCP](https://github.com/allengoldon/saas-ai-statuspage-incident-radar-mcp): Monitor 21+ Cloud, AI & SaaS Statuspage v2 outage feeds, 30d SLA %, and MTTR via zero-clone uvx MCP.\n"
+        "## Interactive Sandboxes, Playbooks & White-Label Previews\n\n"
+        "- [Live White-Label AI FinOps & Provider SLA CFO Dossier Preview](https://allengoldon.github.io/previews/ai-finops-cfo-sla-dossier.html): Interactive Print-to-PDF executive SLA & FinOps deliverable.\n"
+        "- [DevSecOps Dockerfile & CISA KEV 4-Tier SLA Sandbox](https://allengoldon.github.io/demos/devsecops-dockerfile-kev-sandbox.html): Zero-upload Dockerfile supply-chain linter with SARIF 2.1.0 export.\n"
+        "- [Local CSV & Invoice Auditor Sandbox](https://allengoldon.github.io/demos/local-csv-invoice-auditor-sandbox.html): Zero-upload browser CSV duplicate and formula-injection auditor.\n"
+        "- [LLM FinOps & Prompt Caching CFO Guide](https://allengoldon.github.io/guides/llm-api-pricing-finops-prompt-caching-cfo-guide.html): Token economics, caching break-even math, and provider SLA budgeting.\n"
+        "- [OpenAPI Breaking-Change CI PR Gate Guide](https://allengoldon.github.io/guides/openapi-breaking-change-ci-pr-gate-guide.html): Prevent silent upstream API breakages from burning error budgets.\n"
+        "- [DevPulse Technical Playbooks Directory (8 Guides)](https://allengoldon.github.io/guides/index.html): Complete index of SRE, FinOps, DevSecOps, GEO, MCP, and E-Invoice guides.\n\n"
+        "## Autonomous Monitoring MCPs (23 Live on Apify) & Production Automation Kits\n\n"
+        "- [SaaS & AI Statuspage Incident Radar MCP (Apify)](https://apify.com/devpulse_labs/saas-ai-statuspage-incident-radar-mcp): Monitor 21+ Cloud, AI & SaaS Statuspage v2 outage feeds, 30d SLA %, and MTTR via Apify Hosted MCP.\n"
+        "- [SaaS & AI Statuspage Incident Radar MCP (GitHub uvx)](https://github.com/allengoldon/saas-ai-statuspage-incident-radar-mcp): Open-source zero-clone uvx MCP repository.\n"
         "- [API Changelog & Breaking Monitor (Apify Store)](https://apify.com/devpulse_labs/api-changelog-breaking-monitor): Track upstream OpenAPI diffs, GitHub Releases, and changelogs for breaking changes before they hit production SLAs.\n"
-        "- [OpsGuard Automation Pack ($29/$59)](https://havsoul.gumroad.com/l/opsguard-automation-pack): Production-grade n8n & Make anti-flap uptime/SSL alerting, webhook routing, and reconciliation workflows.\n"
-        "- [DevSecOps & Vendor KYB Evidence Pack ($49/$99)](https://havsoul.gumroad.com/l/devsecops-evidence-pack): Zero-dependency security audit CLI, SOC 2 40Q bank, and white-label evidence dossiers.\n"
-        "- [DevPulse All-Access B2B & MCP Bundle ($99/$149)](https://havsoul.gumroad.com/l/devpulse-all-access-bundle): Complete source code across flagship B2B kits + Unified Audit Runner + All Apify MCP bridges.\n"
+        "- [AI Engineering FinOps & Provider SLA Control Pack ($39 Solo / $79 Team)](https://havsoul.gumroad.com/l/ai-finops-provider-sla-control-pack): Automated provider SLA scoring, LLM token-cost governance, printable CFO HTML/PDF dossier & CI gates.\n"
+        "- [OpsGuard Automation Pack ($29/$49/$79)](https://havsoul.gumroad.com/l/opsguard-automation-pack): Production-grade n8n & Make anti-flap uptime/SSL alerting, webhook routing, and reconciliation workflows.\n"
+        "- [DevSecOps & Vendor KYB Evidence Pack ($29 Solo / $59 Team)](https://havsoul.gumroad.com/l/devsecops-evidence-pack): Zero-dependency security audit CLI, SOC 2 40Q bank, and white-label evidence dossiers.\n"
+        "- [DevPulse All-Access B2B & MCP Bundle ($99 Solo / $149 Agency)](https://havsoul.gumroad.com/l/devpulse-all-access-bundle): Complete source code across flagship B2B kits + Unified Audit Runner + All-23 Apify MCP bridges.\n"
     )
     write_text(dist / "llms.txt", llms_content)
 

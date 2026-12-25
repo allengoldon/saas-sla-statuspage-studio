@@ -36,20 +36,20 @@
     },
     {
       "id": "opsguard-automation-pack",
-      "badge": "Gumroad Kit · $29 / $59",
+      "badge": "Gumroad Kit · $29 / $49 / $79",
       "title": "OpsGuard Automation Pack (n8n & Make)",
       "description": "Production-grade anti-flap uptime/SSL alerting, incident webhook routing, invoice/payout reconciliation, and AI Ops guardrail workflows with deterministic Python CLI validation.",
       "url": "https://havsoul.gumroad.com/l/opsguard-automation-pack",
-      "cta_label": "Get OpsGuard Pack ($29/$59) →",
+      "cta_label": "Get OpsGuard Pack ($29/$49/$79) →",
       "rel": "sponsored noopener noreferrer"
     },
     {
       "id": "devsecops-evidence-pack",
-      "badge": "Gumroad Kit · $49 / $99",
+      "badge": "Gumroad Kit · $29 / $59",
       "title": "DevSecOps & Vendor KYB Evidence Pack",
       "description": "Zero-dependency Python CLI auditing dependencies, TLS, SPF/DMARC/Headers, printable White-Label Security Evidence Dossiers, SOC 2 40Q bank, and GitHub Actions weekly gates.",
       "url": "https://havsoul.gumroad.com/l/devsecops-evidence-pack",
-      "cta_label": "Get DevSecOps Pack ($49/$99) →",
+      "cta_label": "Get DevSecOps Pack ($29/$59) →",
       "rel": "sponsored noopener noreferrer"
     },
     {
@@ -132,7 +132,7 @@
     {
       "name": "DevPulse Tools Hub",
       "url": "https://allengoldon.github.io/devpulse-tools/",
-      "summary": "Ecosystem portal for all 12 free zero-upload web suites, 19 MCP servers, and Chrome MV3 productivity extensions."
+      "summary": "Ecosystem portal for all 16 free zero-upload web suites, 24 MCP servers (23 live on Apify), 13 Gumroad kits, and Chrome MV3 productivity extensions."
     }
   ]
 }
